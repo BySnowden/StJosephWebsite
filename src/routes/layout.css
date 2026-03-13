@@ -1,0 +1,9 @@
+@import 'tailwindcss';
+@theme {
+	--color-gold: #b5924c;
+	--color-gold-light: #f5f0e8;
+	--color-gold-yellow: #faf7f2;
+}
+@plugin '@tailwindcss/forms';
+@plugin '@iconify/tailwind4';
+@plugin '@tailwindcss/typography';
