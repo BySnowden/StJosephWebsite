@@ -29,7 +29,7 @@
 
 <section
 	class="relative flex h-screen items-center justify-center overflow-hidden text-center"
-	style="background: url('src/lib/assets/church-interior.jpeg') 50% 50% / cover no-repeat fixed;"
+	style="background: url('/church-interior.jpeg') 50% 50% / cover no-repeat fixed;"
 >
 	<!-- Dark overlay -->
 	<div class="absolute inset-0 bg-black/55"></div>
