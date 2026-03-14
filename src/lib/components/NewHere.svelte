@@ -8,11 +8,10 @@
 
 		<!-- 2x2 Grid -->
 		<div class="grid grid-cols-1 gap-4 sm:grid-cols-2">
-			<!-- Card 1 — swap /placeholders/mass.jpg with your image -->
 			<a
 				href="/mass-times"
 				class="group relative overflow-hidden"
-				style="height: 280px; background: url('src/lib/assets/DSC08787.png') center/cover no-repeat;"
+				style="height: 280px; background: url('/DSC08787.png') center/cover no-repeat;"
 			>
 				<div
 					class="absolute inset-0 bg-stone-900/60 transition-colors group-hover:bg-stone-900/40"
@@ -24,11 +23,10 @@
 				</div>
 			</a>
 
-			<!-- Card 2 — swap /placeholders/parishioner.jpg with your image -->
 			<a
 				href="/register"
 				class="group relative overflow-hidden"
-				style="height: 280px; background: url('src/lib/assets/DSC08752.png') center/cover no-repeat;"
+				style="height: 280px; background: url('/DSC08752.png') center/cover no-repeat;"
 			>
 				<div
 					class="absolute inset-0 bg-stone-900/60 transition-colors group-hover:bg-stone-900/40"
@@ -40,11 +38,10 @@
 				</div>
 			</a>
 
-			<!-- Card 3 — swap /placeholders/involved.jpg with your image -->
 			<a
 				href="/ministries"
 				class="group relative overflow-hidden"
-				style="height: 280px; background: url('src/lib/assets/20141214anoin_2B_2813_29.png') center/cover no-repeat;"
+				style="height: 280px; background: url('/20141214anoin_2B_2813_29.png') center/cover no-repeat;"
 			>
 				<div
 					class="absolute inset-0 bg-stone-900/60 transition-colors group-hover:bg-stone-900/40"
@@ -56,11 +53,10 @@
 				</div>
 			</a>
 
-			<!-- Card 4 — swap /placeholders/catholic.jpg with your image -->
 			<a
 				href="/rcia"
 				class="group relative overflow-hidden"
-				style="height: 280px; background: url('src/lib/assets/RCIA-2592.png') center/cover no-repeat;"
+				style="height: 280px; background: url('/RCIA-2592.png') center/cover no-repeat;"
 			>
 				<div
 					class="absolute inset-0 bg-stone-900/60 transition-colors group-hover:bg-stone-900/40"
